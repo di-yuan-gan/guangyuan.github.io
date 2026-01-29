@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="广源实业有限公司（孟加拉）专业生产PVC橡胶标、硅胶标、皮革标，提供布料刺绣加工、蕾丝产品、仿蕾丝花边产品">
+    <meta name="keywords" content="服装辅料,PVC橡胶标,硅胶标,皮革标,布料刺绣加工,蕾丝产品,仿蕾丝花边产品,孟加拉">
+    <meta name="author" content="广源实业有限公司（孟加拉）">
+    <title>广源实业有限公司（孟加拉）</title>
+    <!-- 网站图标 -->
+    <link rel="icon" href="https://www.google.com/s2/favicons?domain=industry.com" type="image/x-icon">
+    <link rel="shortcut icon" href="https://www.google.com/s2/favicons?domain=industry.com" type="image/x-icon">
+    <link rel="apple-touch-icon" href="https://www.google.com/s2/favicons?domain=industry.com&sz=180">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#1e40af',
+                        accent: '#f59e0b',
+                        dark: '#111827',
+                        light: '#f3f4f6'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                },
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            }
+            .transition-all-300 {
+                transition: all 300ms ease-in-out;
+            }
+            .hover-scale {
+                transition: transform 0.3s ease;
+            }
+            .hover-scale:hover {
+                transform: scale(1.05);
+            }
+            /* 动画效果 */
+            .animate-blob {
+                animation: blob 7s infinite;
+            }
+            .animation-delay-2000 {
+                animation-delay: 2s;
+            }
+            .animation-delay-4000 {
+                animation-delay: 4s;
+            }
+            .animate-fade-in-up {
+                animation: fadeInUp 0.8s ease-out forwards;
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            .animation-delay-200 {
+                animation-delay: 0.2s;
+            }
+            .animation-delay-400 {
+                animation-delay: 0.4s;
+            }
+            .animation-delay-600 {
+                animation-delay: 0.6s;
+            }
+        }
+        @keyframes blob {
+            0%, 100% {
+                transform: translate(-50%, -50%) scale(1);
+            }
+            25% {
+                transform: translate(-50%, -50%) scale(1.1);
+            }
+            50% {
+                transform: translate(-50%, -50%) scale(0.9);
+            }
+            75% {
+                transform: translate(-50%, -50%) scale(1.05);
+            }
+        }
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body class="font-sans bg-light text-dark">
+    <!-- 导航栏 -->
+    <header class="bg-white/95 backdrop-blur-sm shadow-md sticky top-0 z-50 transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-3">
+                    <div class="flex space-x-1">
+                        <div class="bg-red-500 h-8 w-8 rounded-full transform transition-transform duration-300 hover:scale-110"></div>
+                        <div class="bg-yellow-500 h-8 w-8 rounded-full transform transition-transform duration-300 hover:scale-110"></div>
+                        <div class="bg-blue-500 h-8 w-8 rounded-full transform transition-transform duration-300 hover:scale-110"></div>
+                        <div class="bg-black h-8 w-8 rounded-full transform transition-transform duration-300 hover:scale-110"></div>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-secondary">广源实业有限公司</h1>
+                        <p class="text-sm text-gray-500">GUANG YUAN INDUSTRY CO., LTD.（孟加拉）</p>
+                    </div>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#home" class="font-medium text-primary hover:text-secondary transition-all duration-300 relative group">
+                        首页
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                    <a href="#about" class="font-medium text-gray-600 hover:text-primary transition-all duration-300 relative group">
+                        关于我们
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                    <a href="#products" class="font-medium text-gray-600 hover:text-primary transition-all duration-300 relative group">
+                        产品展示
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                    <a href="#services" class="font-medium text-gray-600 hover:text-primary transition-all duration-300 relative group">
+                        服务项目
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                    <a href="#contact" class="font-medium text-gray-600 hover:text-primary transition-all duration-300 relative group">
+                        联系我们
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                </nav>
+                <button class="md:hidden text-gray-600 focus:outline-none transition-all duration-300 hover:text-primary" id="menu-toggle">
+                    <i class="fa fa-bars text-xl"></i>
+                </button>
+            </div>
+            <!-- 移动端菜单 -->
+            <div class="md:hidden hidden mt-4 pb-4 space-y-2" id="mobile-menu">
+                <a href="#home" class="block py-2 font-medium text-primary transition-all duration-300 hover:pl-4">首页</a>
+                <a href="#about" class="block py-2 font-medium text-gray-600 transition-all duration-300 hover:text-primary hover:pl-4">关于我们</a>
+                <a href="#products" class="block py-2 font-medium text-gray-600 transition-all duration-300 hover:text-primary hover:pl-4">产品展示</a>
+                <a href="#services" class="block py-2 font-medium text-gray-600 transition-all duration-300 hover:text-primary hover:pl-4">服务项目</a>
+                <a href="#contact" class="block py-2 font-medium text-gray-600 transition-all duration-300 hover:text-primary hover:pl-4">联系我们</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 英雄区域 -->
+    <section id="home" class="bg-gradient-to-r from-secondary to-primary text-white py-20 md:py-32 relative overflow-hidden">
+        <!-- 背景动画效果 -->
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute top-0 left-0 w-96 h-96 bg-white/10 rounded-full blur-3xl animate-blob"></div>
+            <div class="absolute bottom-0 right-0 w-96 h-96 bg-white/10 rounded-full blur-3xl animate-blob animation-delay-2000"></div>
+            <div class="absolute top-1/2 left-1/2 w-96 h-96 bg-white/5 rounded-full blur-3xl animate-blob animation-delay-4000"></div>
+        </div>
+        <div class="container mx-auto px-4 text-center relative z-10">
+            <h1 class="text-3xl md:text-5xl font-bold mb-4 text-shadow animate-fade-in-up">广源实业有限公司</h1>
+            <p class="text-lg md:text-xl mb-2 max-w-3xl mx-auto animate-fade-in-up animation-delay-200">GUANG YUAN INDUSTRY CO., LTD.（孟加拉）</p>
+            <p class="text-lg md:text-xl mb-8 max-w-3xl mx-auto animate-fade-in-up animation-delay-400">PVC RUBBER PATCH | SILICONE PATCH | LEATHER PATCH | CLOTH EMBROIDERY PROCESS | LACE PRODUCTS | LACE-LIKE BORDER PRODUCTS</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4 animate-fade-in-up animation-delay-600">
+                <a href="#products" class="bg-white text-primary font-medium px-8 py-4 rounded-lg hover:bg-gray-100 transition-all duration-300 transform hover:scale-105 shadow-lg group">
+                    <span class="flex items-center justify-center">
+                        查看产品
+                        <i class="fa fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform duration-300"></i>
+                    </span>
+                </a>
+                <a href="#contact" class="bg-accent text-white font-medium px-8 py-4 rounded-lg hover:bg-amber-600 transition-all duration-300 transform hover:scale-105 shadow-lg group">
+                    <span class="flex items-center justify-center">
+                        联系我们
+                        <i class="fa fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform duration-300"></i>
+                    </span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16 animate-on-scroll">
+                <h2 class="text-3xl font-bold mb-4 text-secondary">关于我们</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-3xl mx-auto">广源实业有限公司（孟加拉）是一家专业从事服装辅料生产的企业，拥有先进的生产设备和丰富的行业经验。</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="animate-on-scroll">
+                    <h3 class="text-2xl font-bold mb-4 text-primary">公司简介</h3>
+                    <p class="text-gray-600 mb-4">广源实业有限公司（孟加拉）成立于2010年，总部位于孟加拉国达卡市，是一家专注于服装辅料生产的企业。公司拥有现代化的生产工厂和专业的技术团队，致力于为客户提供高质量的产品和服务。</p>
+                    <p class="text-gray-600 mb-4">我们的产品远销全球多个国家和地区，与众多国际知名服装品牌建立了长期稳定的合作关系。公司秉承"质量第一、客户至上"的经营理念，不断创新和发展，已成为行业内的佼佼者。</p>
+                    <div class="flex flex-wrap gap-4 mt-8">
+                        <div class="flex items-center space-x-2">
+                            <i class="fa fa-check-circle text-green-500"></i>
+                            <span>10年行业经验</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fa fa-check-circle text-green-500"></i>
+                            <span>现代化生产设备</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fa fa-check-circle text-green-500"></i>
+                            <span>专业技术团队</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fa fa-check-circle text-green-500"></i>
+                            <span>全球销售网络</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative animate-on-scroll">
+                    <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=modern%20factory%20building%20with%20textile%20production%20equipment&image_size=landscape_16_9" alt="公司工厂" class="rounded-lg shadow-lg w-full h-auto">
+                    <div class="absolute -bottom-6 -right-6 bg-white p-4 rounded-lg shadow-lg">
+                        <div class="flex items-center space-x-3">
+                            <div class="text-3xl font-bold text-primary">10+</div>
+                            <div>
+                                <p class="text-sm text-gray-500">年行业经验</p>
+                                <p class="font-medium">专业制造</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 产品展示 -->
+    <section id="products" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16 animate-fade-in-up">
+                <h2 class="text-3xl font-bold mb-4 text-secondary">产品展示</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-3xl mx-auto">我们提供多样化的服装辅料产品，满足不同客户的需求。</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 产品1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition-all duration-300 hover:shadow-xl group product-card">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=PVC%20rubber%20labels%20for%20clothing%20fashion%20accessories%20close%20up&image_size=square" alt="PVC橡胶标" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                            <div class="p-4 text-white">
+                                <p class="font-medium">高品质PVC橡胶材质</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-primary">PVC橡胶标</h3>
+                        <p class="text-gray-600 mb-4">高品质PVC橡胶材质，耐磨耐用，适用于各类服装、鞋帽等产品。</p>
+                        <a href="#" class="product-detail-link text-primary font-medium flex items-center group" data-product="pvc">
+                            查看详情 <i class="fa fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform duration-300"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- 产品2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition-all duration-300 hover:shadow-xl group product-card">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=silicone%20labels%20for%20sportswear%20yoga%20clothing%20colorful&image_size=square" alt="硅胶标" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                            <div class="p-4 text-white">
+                                <p class="font-medium">环保硅胶材质</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-primary">硅胶标</h3>
+                        <p class="text-gray-600 mb-4">环保硅胶材质，柔软舒适，色彩鲜艳，适合高端服装品牌。</p>
+                        <a href="#" class="product-detail-link text-primary font-medium flex items-center group" data-product="silicone">
+                            查看详情 <i class="fa fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform duration-300"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- 产品3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition-all duration-300 hover:shadow-xl group product-card">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=leather%20labels%20for%20jeans%20clothing%20brown%20embossed&image_size=square" alt="皮革标" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                            <div class="p-4 text-white">
+                                <p class="font-medium">优质皮革材质</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-primary">皮革标</h3>
+                        <p class="text-gray-600 mb-4">优质皮革材质，质感细腻，彰显品牌档次，适用于各类服装。</p>
+                        <a href="#" class="product-detail-link text-primary font-medium flex items-center group" data-product="leather">
+                            查看详情 <i class="fa fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform duration-300"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- 产品4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition-all duration-300 hover:shadow-xl group product-card">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=fabric%20embroidery%20work%20colorful%20patterns%20on%20cloth&image_size=square" alt="布料刺绣加工" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                            <div class="p-4 text-white">
+                                <p class="font-medium">专业刺绣工艺</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-primary">布料刺绣加工</h3>
+                        <p class="text-gray-600 mb-4">专业刺绣工艺，图案精美，色彩丰富，为服装增添独特魅力。</p>
+                        <a href="#" class="product-detail-link text-primary font-medium flex items-center group" data-product="embroidery">
+                            查看详情 <i class="fa fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform duration-300"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- 产品5 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition-all duration-300 hover:shadow-xl group product-card">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=lace%20fabric%20products%20white%20elegant%20pattern&image_size=square" alt="蕾丝产品" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                            <div class="p-4 text-white">
+                                <p class="font-medium">高品质蕾丝面料</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-primary">蕾丝产品</h3>
+                        <p class="text-gray-600 mb-4">高品质蕾丝面料，质地柔软，花纹精美，适用于女性服装。</p>
+                        <a href="#" class="product-detail-link text-primary font-medium flex items-center group" data-product="lace">
+                            查看详情 <i class="fa fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform duration-300"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- 产品6 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition-all duration-300 hover:shadow-xl group product-card">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=fake%20lace%20trim%20products%20decorative%20fabric%20border&image_size=square" alt="仿蕾丝花边产品" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                            <div class="p-4 text-white">
+                                <p class="font-medium">仿真蕾丝花边</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-primary">仿蕾丝花边产品</h3>
+                        <p class="text-gray-600 mb-4">仿真蕾丝花边，外观精美，价格实惠，是理想的蕾丝替代品。</p>
+                        <a href="#" class="product-detail-link text-primary font-medium flex items-center group" data-product="fakelace">
+                            查看详情 <i class="fa fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform duration-300"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 服务项目 -->
+    <section id="services" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16 animate-on-scroll">
+                <h2 class="text-3xl font-bold mb-4 text-secondary">服务项目</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-3xl mx-auto">我们提供全方位的服装辅料服务，从设计到生产，满足客户的各种需求。</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- 服务1 -->
+                <div class="bg-light p-8 rounded-lg shadow-md hover-scale animate-on-scroll">
+                    <div class="bg-primary text-white h-16 w-16 rounded-full flex items-center justify-center mb-6">
+                        <i class="fa fa-pencil text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-secondary">产品设计</h3>
+                    <p class="text-gray-600">专业的设计团队，根据客户需求提供个性化的产品设计方案，确保产品符合客户的品牌形象和市场定位。</p>
+                </div>
+                <!-- 服务2 -->
+                <div class="bg-light p-8 rounded-lg shadow-md hover-scale animate-on-scroll">
+                    <div class="bg-primary text-white h-16 w-16 rounded-full flex items-center justify-center mb-6">
+                        <i class="fa fa-cogs text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-secondary">生产制造</h3>
+                    <p class="text-gray-600">现代化的生产设备和严格的质量控制体系，确保产品的品质和交期，满足客户的生产需求。</p>
+                </div>
+                <!-- 服务3 -->
+                <div class="bg-light p-8 rounded-lg shadow-md hover-scale animate-on-scroll">
+                    <div class="bg-primary text-white h-16 w-16 rounded-full flex items-center justify-center mb-6">
+                        <i class="fa fa-truck text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-secondary">物流配送</h3>
+                    <p class="text-gray-600">完善的物流配送网络，确保产品及时送达客户手中，为客户提供便捷的服务体验。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16 animate-on-scroll">
+                <h2 class="text-3xl font-bold mb-4 text-secondary">联系我们</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-3xl mx-auto">如果您对我们的产品和服务有任何疑问，欢迎随时联系我们。</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-1 gap-12">
+                <div>
+                    <div class="bg-white p-8 rounded-lg shadow-md mb-8 animate-on-scroll">
+                        <h3 class="text-2xl font-bold mb-6 text-secondary">联系方式</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start space-x-4">
+                                <div class="bg-light h-10 w-10 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i class="fa fa-user text-primary"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium mb-1">联系人</h4>
+                                    <p class="text-gray-600">杨健 YANG JIAN</p>
+                                    <p class="text-gray-600">MANAGING DIRECTOR</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                                <div class="bg-light h-10 w-10 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i class="fa fa-phone text-primary"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium mb-1">电话</h4>
+                                    <p class="text-gray-600">+88 018 9605 9432</p>
+                                    <p class="text-gray-600">+86 136 8897 6056</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                                <div class="bg-light h-10 w-10 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i class="fa fa-envelope text-primary"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium mb-1">邮箱</h4>
+                                    <p class="text-gray-600">yangjian201901@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                                <div class="bg-light h-10 w-10 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i class="fa fa-map-marker text-primary"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium mb-1">地址</h4>
+                                    <p class="text-gray-600">Holding -08/752.Block-G ,Road-1,Ward-8,Zirabo.Ashulia.Savar.Dhaka</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-8">
+                            <h4 class="font-medium mb-4">关注我们</h4>
+                            <div class="flex space-x-4">
+                                <a href="#" class="bg-light h-10 w-10 rounded-full flex items-center justify-center hover:bg-primary hover:text-white transition-all-300">
+                                    <i class="fa fa-facebook"></i>
+                                </a>
+                                <a href="#" class="bg-light h-10 w-10 rounded-full flex items-center justify-center hover:bg-primary hover:text-white transition-all-300">
+                                    <i class="fa fa-twitter"></i>
+                                </a>
+                                <a href="#" class="bg-light h-10 w-10 rounded-full flex items-center justify-center hover:bg-primary hover:text-white transition-all-300">
+                                    <i class="fa fa-linkedin"></i>
+                                </a>
+                                <a href="#" class="bg-light h-10 w-10 rounded-full flex items-center justify-center hover:bg-primary hover:text-white transition-all-300">
+                                    <i class="fa fa-instagram"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-md animate-on-scroll">
+                        <h3 class="text-2xl font-bold mb-6 text-secondary">营业时间</h3>
+                        <div class="space-y-2">
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">周一至周五</span>
+                                <span class="font-medium">9:00 - 18:00</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">周六</span>
+                                <span class="font-medium">9:00 - 12:00</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">周日</span>
+                                <span class="font-medium">休息</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-dark text-white py-16 relative overflow-hidden">
+        <!-- 背景装饰 -->
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden">
+            <div class="absolute top-0 left-0 w-64 h-64 bg-primary/10 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-0 right-0 w-64 h-64 bg-secondary/10 rounded-full blur-3xl"></div>
+        </div>
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="animate-on-scroll">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="flex space-x-1">
+                            <div class="bg-red-500 h-8 w-8 rounded-full transform transition-transform duration-300 hover:scale-110 hover:rotate-12"></div>
+                            <div class="bg-yellow-500 h-8 w-8 rounded-full transform transition-transform duration-300 hover:scale-110 hover:rotate-12"></div>
+                            <div class="bg-blue-500 h-8 w-8 rounded-full transform transition-transform duration-300 hover:scale-110 hover:rotate-12"></div>
+                            <div class="bg-black h-8 w-8 rounded-full transform transition-transform duration-300 hover:scale-110 hover:rotate-12"></div>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-white transform transition-transform duration-300 hover:translate-x-2">广源实业有限公司</h3>
+                            <p class="text-gray-400">GUANG YUAN INDUSTRY CO., LTD.（孟加拉）</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-6 leading-relaxed">PVC RUBBER PATCH | SILICONE PATCH | LEATHER PATCH | CLOTH EMBROIDERY PROCESS | LACE PRODUCTS | LACE-LIKE BORDER PRODUCTS</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-all duration-300 transform hover:scale-125 hover:rotate-15 bg-gray-800/50 p-2 rounded-full">
+                            <i class="fa fa-facebook"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-all duration-300 transform hover:scale-125 hover:rotate-15 bg-gray-800/50 p-2 rounded-full">
+                            <i class="fa fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-all duration-300 transform hover:scale-125 hover:rotate-15 bg-gray-800/50 p-2 rounded-full">
+                            <i class="fa fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-all duration-300 transform hover:scale-125 hover:rotate-15 bg-gray-800/50 p-2 rounded-full">
+                            <i class="fa fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="animate-on-scroll">
+                    <h3 class="text-lg font-bold mb-6 text-white relative inline-block">
+                        快速链接
+                        <span class="absolute -bottom-2 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span>
+                    </h3>
+                    <ul class="space-y-4">
+                        <li><a href="#home" class="text-gray-400 hover:text-white transition-all duration-300 flex items-center group">
+                            <i class="fa fa-angle-right mr-2 text-primary/0 group-hover:text-primary transition-all duration-300"></i>
+                            首页
+                            <span class="absolute w-0 h-0.5 bg-white transition-all duration-300 group-hover:w-full"></span>
+                        </a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition-all duration-300 flex items-center group">
+                            <i class="fa fa-angle-right mr-2 text-primary/0 group-hover:text-primary transition-all duration-300"></i>
+                            关于我们
+                        </a></li>
+                        <li><a href="#products" class="text-gray-400 hover:text-white transition-all duration-300 flex items-center group">
+                            <i class="fa fa-angle-right mr-2 text-primary/0 group-hover:text-primary transition-all duration-300"></i>
+                            产品展示
+                        </a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition-all duration-300 flex items-center group">
+                            <i class="fa fa-angle-right mr-2 text-primary/0 group-hover:text-primary transition-all duration-300"></i>
+                            服务项目
+                        </a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition-all duration-300 flex items-center group">
+                            <i class="fa fa-angle-right mr-2 text-primary/0 group-hover:text-primary transition-all duration-300"></i>
+                            联系我们
+                        </a></li>
+                    </ul>
+                </div>
+                <div class="animate-on-scroll">
+                    <h3 class="text-lg font-bold mb-6 text-white relative inline-block">
+                        产品分类
+                        <span class="absolute -bottom-2 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span>
+                    </h3>
+                    <ul class="space-y-4">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-all duration-300 flex items-center group">
+                            <i class="fa fa-angle-right mr-2 text-primary/0 group-hover:text-primary transition-all duration-300"></i>
+                            PVC橡胶标
+                        </a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-all duration-300 flex items-center group">
+                            <i class="fa fa-angle-right mr-2 text-primary/0 group-hover:text-primary transition-all duration-300"></i>
+                            硅胶标
+                        </a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-all duration-300 flex items-center group">
+                            <i class="fa fa-angle-right mr-2 text-primary/0 group-hover:text-primary transition-all duration-300"></i>
+                            皮革标
+                        </a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-all duration-300 flex items-center group">
+                            <i class="fa fa-angle-right mr-2 text-primary/0 group-hover:text-primary transition-all duration-300"></i>
+                            布料刺绣加工
+                        </a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-all duration-300 flex items-center group">
+                            <i class="fa fa-angle-right mr-2 text-primary/0 group-hover:text-primary transition-all duration-300"></i>
+                            蕾丝产品
+                        </a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-all duration-300 flex items-center group">
+                            <i class="fa fa-angle-right mr-2 text-primary/0 group-hover:text-primary transition-all duration-300"></i>
+                            仿蕾丝花边产品
+                        </a></li>
+                    </ul>
+                </div>
+                <div class="animate-on-scroll">
+                    <h3 class="text-lg font-bold mb-6 text-white relative inline-block">
+                        联系我们
+                        <span class="absolute -bottom-2 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span>
+                    </h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start space-x-3 group">
+                            <i class="fa fa-user text-primary mt-1 transition-all duration-300 group-hover:scale-110 group-hover:translate-y-1"></i>
+                            <span class="text-gray-400 group-hover:text-white transition-all duration-300">杨健 YANG JIAN</span>
+                        </li>
+                        <li class="flex items-start space-x-3 group">
+                            <i class="fa fa-phone text-primary mt-1 transition-all duration-300 group-hover:scale-110 group-hover:translate-y-1"></i>
+                            <span class="text-gray-400 group-hover:text-white transition-all duration-300">+88 018 9605 9432</span>
+                        </li>
+                        <li class="flex items-start space-x-3 group">
+                            <i class="fa fa-phone text-primary mt-1 transition-all duration-300 group-hover:scale-110 group-hover:translate-y-1"></i>
+                            <span class="text-gray-400 group-hover:text-white transition-all duration-300">+86 136 8897 6056</span>
+                        </li>
+                        <li class="flex items-start space-x-3 group">
+                            <i class="fa fa-envelope text-primary mt-1 transition-all duration-300 group-hover:scale-110 group-hover:translate-y-1"></i>
+                            <span class="text-gray-400 group-hover:text-white transition-all duration-300">yangjian201901@gmail.com</span>
+                        </li>
+                        <li class="flex items-start space-x-3 group">
+                            <i class="fa fa-map-marker text-primary mt-1 transition-all duration-300 group-hover:scale-110 group-hover:translate-y-1"></i>
+                            <span class="text-gray-400 group-hover:text-white transition-all duration-300">Holding -08/752.Block-G ,Road-1,Ward-8,Zirabo.Ashulia.Savar.Dhaka</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center animate-on-scroll">
+                <div class="flex flex-wrap justify-center gap-4 mb-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition-all duration-300">隐私政策</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-all duration-300">使用条款</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-all duration-300">网站地图</a>
+                </div>
+                <p class="text-gray-400">© 2024 广源实业有限公司 GUANG YUAN INDUSTRY CO., LTD.（孟加拉）. 保留所有权利.</p>
+                <p class="text-gray-500 text-sm mt-2">专业服装辅料制造商 | 品质保证 | 全球服务</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 回到顶部按钮 -->
+    <button id="back-to-top" class="fixed bottom-8 right-8 bg-primary text-white h-12 w-12 rounded-full flex items-center justify-center shadow-lg opacity-0 invisible transition-all duration-300">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // 移动端菜单切换
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // 回到顶部按钮
+        const backToTopButton = document.getElementById('back-to-top');
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.remove('opacity-0', 'invisible');
+                backToTopButton.classList.add('opacity-100', 'visible');
+            } else {
+                backToTopButton.classList.remove('opacity-100', 'visible');
+                backToTopButton.classList.add('opacity-0', 'invisible');
+            }
+        });
+
+        backToTopButton.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // 导航栏滚动效果
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 50) {
+                navbar.classList.add('py-2', 'shadow-lg');
+                navbar.classList.remove('py-3', 'shadow-md');
+            } else {
+                navbar.classList.add('py-3', 'shadow-md');
+                navbar.classList.remove('py-2', 'shadow-lg');
+            }
+        });
+
+        // 滚动动画
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in-up');
+                }
+            });
+        }, observerOptions);
+
+        // 观察需要动画的元素
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+
+        // 产品详情模态框
+        const modal = document.createElement('div');
+        modal.className = 'fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden';
+        modal.id = 'product-modal';
+        modal.innerHTML = `
+            <div class="bg-white rounded-lg shadow-xl max-w-4xl w-full max-h-[90vh] overflow-y-auto">
+                <div class="relative">
+                    <button id="close-modal" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700">
+                        <i class="fa fa-times text-2xl"></i>
+                    </button>
+                    <div class="p-6">
+                        <div id="modal-content"></div>
+                    </div>
+                </div>
+            </div>
+        `;
+        document.body.appendChild(modal);
+
+        // 产品详细信息
+        const productDetails = {
+            'pvc': {
+                title: 'PVC橡胶标',
+                description: 'PVC橡胶标是一种常用的服装辅料，采用高品质PVC橡胶材质制作而成。',
+                features: [
+                    '耐磨耐用，不易褪色',
+                    '防水防潮，适合各种环境',
+                    '色彩鲜艳，可定制各种图案',
+                    '适用于各类服装、鞋帽、箱包等产品',
+                    '工艺精湛，品质保证'
+                ],
+                applications: '广泛应用于运动服装、休闲服装、童装、鞋帽、箱包等产品的标识和装饰。'
+            },
+            'silicone': {
+                title: '硅胶标',
+                description: '硅胶标是一种环保型服装辅料，采用高品质硅胶材质制作而成。',
+                features: [
+                    '环保无毒，符合国际标准',
+                    '柔软舒适，手感好',
+                    '色彩鲜艳，立体感强',
+                    '耐高温、耐水洗',
+                    '适合高端服装品牌'
+                ],
+                applications: '广泛应用于运动服、瑜伽服、球服、休闲服等高端服装产品。'
+            },
+            'leather': {
+                title: '皮革标',
+                description: '皮革标是一种高档服装辅料，采用优质皮革材质制作而成。',
+                features: [
+                    '质感细腻，彰显品牌档次',
+                    '耐用性强，不易损坏',
+                    '可压印各种图案和文字',
+                    '适合高端服装品牌',
+                    '工艺精湛，品质保证'
+                ],
+                applications: '广泛应用于牛仔裤、皮衣、皮包、皮鞋等高端产品的标识和装饰。'
+            },
+            'embroidery': {
+                title: '布料刺绣加工',
+                description: '布料刺绣加工是一种传统的服装装饰工艺，通过专业的刺绣设备在布料上绣制各种图案。',
+                features: [
+                    '图案精美，色彩丰富',
+                    '工艺精湛，立体感强',
+                    '可定制各种复杂图案',
+                    '适合各种布料材质',
+                    '耐用性强，不易脱落'
+                ],
+                applications: '广泛应用于服装、鞋帽、箱包、家居饰品等产品的装饰。'
+            },
+            'lace': {
+                title: '蕾丝产品',
+                description: '蕾丝产品是一种高档服装辅料，采用优质蕾丝面料制作而成。',
+                features: [
+                    '质地柔软，手感舒适',
+                    '花纹精美，立体感强',
+                    '透气性好，适合夏季服装',
+                    '可定制各种图案和颜色',
+                    '适合女性服装'
+                ],
+                applications: '广泛应用于女性服装、婚纱、晚礼服、家居饰品等产品的装饰。'
+            },
+            'fakelace': {
+                title: '仿蕾丝花边产品',
+                description: '仿蕾丝花边产品是一种经济实惠的蕾丝替代品，采用优质材料制作而成。',
+                features: [
+                    '外观精美，接近真蕾丝',
+                    '价格实惠，成本低廉',
+                    '耐用性强，不易损坏',
+                    '可定制各种图案和颜色',
+                    '适合批量生产'
+                ],
+                applications: '广泛应用于服装、鞋帽、箱包、家居饰品等产品的装饰。'
+            }
+        };
+
+        // 打开模态框
+        function openModal(productId) {
+            const product = productDetails[productId];
+            if (!product) return;
+
+            const modalContent = document.getElementById('modal-content');
+            modalContent.innerHTML = `
+                <h2 class="text-2xl font-bold mb-4 text-primary">${product.title}</h2>
+                <p class="text-gray-600 mb-6">${product.description}</p>
+                <h3 class="text-xl font-bold mb-3 text-secondary">产品特点</h3>
+                <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
+                    ${product.features.map(feature => `<li>${feature}</li>`).join('')}
+                </ul>
+                <h3 class="text-xl font-bold mb-3 text-secondary">应用领域</h3>
+                <p class="text-gray-600">${product.applications}</p>
+                <div class="mt-8">
+                    <a href="#contact" class="bg-primary text-white font-medium px-6 py-3 rounded-lg hover:bg-secondary transition-all-300 inline-block">
+                        联系我们 <i class="fa fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            `;
+
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        // 关闭模态框
+        document.getElementById('close-modal').addEventListener('click', function() {
+            modal.classList.add('hidden');
+            document.body.style.overflow = '';
+        });
+
+        // 点击模态框外部关闭
+        modal.addEventListener('click', function(e) {
+            if (e.target === modal) {
+                modal.classList.add('hidden');
+                document.body.style.overflow = '';
+            }
+        });
+
+        // 为查看详情链接添加点击事件
+        document.querySelectorAll('.product-detail-link').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const productId = this.getAttribute('data-product');
+                openModal(productId);
+            });
+        });
+    </script>
+</body>
+</html>
